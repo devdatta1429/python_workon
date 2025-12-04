@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Full Revision</title>
+</head>
+<body>
+
+    <!-- Headings -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <!-- Paragraph + Text Formatting -->
+    <p>This is a <b>bold</b>, <i>italic</i>, <u>underlined</u>, <strong>strong</strong>, <em>emphasized</em> text.</p>
+    <mark>Highlighted text</mark>
+    <small>Small text</small>
+    <del>Deleted text</del>
+    <ins>Inserted text</ins>
+    X<sup>2</sup> | H<sub>2</sub>O
+
+    <!-- Links and Images -->
+    <a href="https://example.com" target="_blank">Click Me</a>
+    <br>
+    <img src="image.jpg" alt="Sample Image" width="200">
+
+    <!-- Lists -->
+    <ul>
+        <li>Unordered Item</li>
+    </ul>
+
+    <ol>
+        <li>Ordered Item</li>
+    </ol>
+
+    <!-- Tables -->
+    <table border="1">
+        <tr><th>Name</th><th>Age</th></tr>
+        <tr><td>John</td><td>20</td></tr>
+    </table>
+
+    <!-- Forms -->
+    <form>
+        <input type="text" placeholder="Enter name">
+        <input type="number">
+        <input type="email">
+        <input type="password">
+        <textarea></textarea>
+        <select>
+            <option>Option 1</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- Media -->
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <video controls width="300">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <!-- Semantic Tags -->
+    <header>Header Area</header>
+    <nav>Navigation</nav>
+    <section>Section Content</section>
+    <article>Article Content</article>
+    <aside>Sidebar</aside>
+    <footer>Footer Area</footer>
+
+    <!-- Container Tags -->
+    <div>This is a div</div>
+    <span>This is a span</span>
+
+</body>
+</html>
